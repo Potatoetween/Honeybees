@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<head>
+<title>
+Honey bees
+</title> 
+</head>
+<body>
+    <h1>
+        what are they
+    </h1>
+    <ul>
+     <li> <a href= "honeybees"> home</li>
+     <li> <a href= "https://kids.nationalgeographic.com/animals/invertebrates/facts/honeybee"> more</il>
+    </ul>
+</body>
